@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! A small program on wcli, for trying the help and the completion scripts:
 //! `cargo run --example tool -- completions bash | bash -n`.

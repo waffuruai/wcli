@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Command-line parsing for Waffuru's tools, after [commander.js]: a tree of
 //! commands, each declared with the flags and arguments it takes in the

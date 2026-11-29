@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Words to [`Matches`]: options wherever they come, a word that names a
 //! subcommand descends into it, the rest fill the arguments in order.
