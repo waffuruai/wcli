@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! A small program on wcli, for trying the help and the completion scripts:
 //! `cargo run --example tool -- completions bash | bash -n`.
 

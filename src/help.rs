@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The usage line and the help, generated from the declarations: what a
 //! command does, its arguments, options and subcommands, in commander's
 //! layout, wrapped to [`WIDTH`] columns.
