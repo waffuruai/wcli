@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use crate::{Arg, Command, Exit, Opt, Shell};
 
 fn program() -> Command {

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Completion scripts for bash, zsh and fish, generated from the command
 //! tree: every command's subcommands, aliases, options (its own and its
 //! parents'), the choices of its arguments, and the choices of an option's

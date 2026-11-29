@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! A small program on wcli, for trying the help and the completion scripts:
 //! `cargo run --example tool -- completions bash | bash -n`.
 

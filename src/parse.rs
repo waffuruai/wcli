@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Words to [`Matches`]: options wherever they come, a word that names a
 //! subcommand descends into it, the rest fill the arguments in order.
 

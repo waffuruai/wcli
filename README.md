@@ -1,3 +1,4 @@
+<!-- See COPYRIGHT in the repository root. -->
 # wcli
 
 [![CI](https://github.com/waffuruai/wcli/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/waffuruai/wcli/actions/workflows/ci.yml)
