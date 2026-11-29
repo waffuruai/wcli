@@ -113,4 +113,6 @@ Branches: pull requests go into `dev` (squash); `main` takes `dev` by a merge or
 
 ## License
 
+See [COPYRIGHT](COPYRIGHT) and [file-level copyright notices](REUSE.toml).
+
 [MIT](LICENSE).
