@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# Path-level copyright attribution. SPDX license tags stay with source files.
+version = 1
+
+[[annotations]]
+path = [
+    "COPYRIGHT",
+    "README.md",
+    "examples/tool.rs",
+    "src/*.rs",
+]
+SPDX-FileCopyrightText = ["2026 Waffuru AI, Inc."]

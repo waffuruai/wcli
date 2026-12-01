@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT -->
 # wcli
 
 [![CI](https://github.com/waffuruai/wcli/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/waffuruai/wcli/actions/workflows/ci.yml)
@@ -111,5 +112,7 @@ Branches: pull requests go into `dev` (squash); `main` takes `dev` by a merge or
 [`release.yml`](.github/workflows/release.yml) checks the tag is on `main` and matches `Cargo.toml`, runs the tests, packages the crate, publishes a GitHub Release with generated notes and the `.crate` file, and then publishes the crate to [crates.io](https://crates.io/crates/wcli) through trusted publishing: crates.io trusts this workflow running in the `release` environment, so no token is stored. A version already on crates.io is skipped, so the workflow can be run again from the tag (`gh workflow run release.yml --ref vX.Y.Z`). Then bump the pin in each dependent.
 
 ## License
+
+See [COPYRIGHT](COPYRIGHT) and [file-level copyright notices](REUSE.toml).
 
 [MIT](LICENSE).
