@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # The tasks contributors and CI run. Rust comes from rustup at the toolchain rust-toolchain.toml
 # pins, as in pantry; a global mise rust sets RUSTUP_TOOLCHAIN, which would win over the pin, so
 # every task unsets it. Keep the pins equal to pantry's.
